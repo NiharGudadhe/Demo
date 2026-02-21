@@ -1,0 +1,4 @@
+numpy
+pymysql
+seaborn
+pymongo
